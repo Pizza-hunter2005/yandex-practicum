@@ -1,0 +1,22 @@
+Эксперимент,Параметры,Захватов из 10,Успехов из 10
+in-domain,{},10,10
+cube attempt 1,"{""cube_x"": 0.15, ""cube_y"": 0.1}",0,0
+cube attempt 2,"{""cube_x"": 0.2, ""cube_y"": 0.125}",0,0
+cube attempt 3,"{""cube_x"": 0.25, ""cube_y"": 0.15}",0,0
+cube attempt 4,"{""cube_x"": 0.275, ""cube_y"": 0.175}",0,0
+cube attempt 5,"{""cube_x"": 0.3, ""cube_y"": 0.2}",0,0
+cube attempt 6,"{""cube_x"": 0.3, ""cube_y"": 0.25}",0,0
+cube attempt 7,"{""cube_x"": 0.3, ""cube_y"": 0.3}",0,0
+cube attempt 8,"{""cube_x"": -0.15, ""cube_y"": 0.1}",0,0
+cube attempt 9,"{""cube_x"": -0.25, ""cube_y"": 0.15}",0,0
+cube attempt 10,"{""cube_x"": -0.3, ""cube_y"": 0.25}",0,0
+cube FINAL,"{""cube_x"": 0.15, ""cube_y"": 0.1}",0,0
+noise attempt 1,"{""obs_noise"": 0.02}",7,5
+noise attempt 2,"{""obs_noise"": 0.05}",3,1
+noise attempt 3,"{""obs_noise"": 0.075}",1,0
+noise attempt 4,"{""obs_noise"": 0.1}",0,0
+noise attempt 5,"{""obs_noise"": 0.15}",0,0
+noise attempt 6,"{""obs_noise"": 0.2}",0,0
+noise attempt 7,"{""obs_noise"": 0.3}",0,0
+noise attempt 8,"{""obs_noise"": 0.4}",0,0
+noise FINAL,"{""obs_noise"": 0.02}",7,5

@@ -1,0 +1,16 @@
+{
+  "name": "qpos_strong",
+  "change": "env_cfg.reward_config.scales.robot_target_qpos = 30.0",
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "mean_reward": 4534.64208984375,
+  "final_step": 1000,
+  "SR": 0,
+  "grasps": 0,
+  "elapsed_seconds": 8678.094723939896,
+  "elapsed_is_full": true,
+  "checkpoint": "model_1000.pt",
+  "curve_start": 2,
+  "backend": "GTX 1650 / Docker",
+  "observation": "Подъём куба в 0/10, конечное расстояние < 0.05 м в 0/10; визуальную оценку см. видео."
+}

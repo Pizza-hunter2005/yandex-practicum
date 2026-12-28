@@ -1,0 +1,49 @@
+{
+  "base_num_envs": 4096,
+  "base_iters": 1001,
+  "seed": 1,
+  "runs": [
+    {
+      "name": "baseline",
+      "iters": 1001,
+      "key": null,
+      "value": null,
+      "change": "Дефолтные веса; NUM_ENVS и MAX_ITERS как в исходном ноутбуке"
+    },
+    {
+      "name": "max_iters_500",
+      "iters": 500,
+      "key": null,
+      "value": null,
+      "change": "MAX_ITERS = 500"
+    },
+    {
+      "name": "box_target_strong",
+      "iters": 1001,
+      "key": "box_target",
+      "value": 40.0,
+      "change": "env_cfg.reward_config.scales.box_target = 40.0"
+    },
+    {
+      "name": "qpos_strong",
+      "iters": 1001,
+      "key": "robot_target_qpos",
+      "value": 30.0,
+      "change": "env_cfg.reward_config.scales.robot_target_qpos = 30.0"
+    },
+    {
+      "name": "gripper_box_zero",
+      "iters": 1001,
+      "key": "gripper_box",
+      "value": 0.0,
+      "change": "env_cfg.reward_config.scales.gripper_box = 0.0"
+    }
+  ],
+  "hypothesis": {
+    "parameter": "gripper_box",
+    "change": "4.0 → 0.0",
+    "mean_reward": "ниже baseline",
+    "SR": "минимум на 1/10 ниже baseline",
+    "reason": "Без вознаграждения за приближение к кубу агенту сложнее освоить фазу подхода; box_target активируется после касания."
+  }
+}

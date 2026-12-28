@@ -1,0 +1,54 @@
+Загрузка чекпоинта: /content/drive/MyDrive/PhysicalAI_Practices/logs/my_first_run/model_1000.pt
+Device -- cuda:0
+Key device -- {CudaDevice(id=0)}
+obs_shape: 66
+JITing reset and step
+Done JITing reset and step
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'policy': {'activation': 'elu', 'actor_hidden_dims': [512, 256, 128], 'class_name': 'ActorCritic', 'critic_hidden_dims': [512, 256, 128], 'init_noise_std': 1.0}, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1}
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1, 'actor': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu', 'distribution_cfg': {'class_name': 'rsl_rl.modules.distribution.GaussianDistribution', 'init_std': 1.0}}, 'critic': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu'}, 'obs_groups': {'actor': ['state'], 'critic': ['state']}}
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['state']
+	 critic :  ['state']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+Среда:    PandaPickCube
+Эпизодов: 10
+
+/usr/local/lib/python3.13/dist-packages/jax/_src/core.py:789: RuntimeWarning: overflow encountered in cast
+  c_arg = dtypes.canonicalize_value(arg)
+{'episode': 1, 'reward': 336.89139461517334, 'grasped': False, 'success': False, 'final_pos_err': 0.22826174585834486}
+{'episode': 2, 'reward': 284.9673358798027, 'grasped': False, 'success': False, 'final_pos_err': 0.3869085481704011}
+{'episode': 3, 'reward': 357.27631038427353, 'grasped': False, 'success': False, 'final_pos_err': 0.3785477501977575}
+{'episode': 4, 'reward': 337.921956717968, 'grasped': False, 'success': False, 'final_pos_err': 0.5977476491617519}
+{'episode': 5, 'reward': 292.1306844353676, 'grasped': False, 'success': False, 'final_pos_err': 0.3968711798297566}
+{'episode': 6, 'reward': 256.1792725920677, 'grasped': False, 'success': False, 'final_pos_err': 0.474757256017913}
+{'episode': 7, 'reward': 364.33359664678574, 'grasped': False, 'success': False, 'final_pos_err': 0.3069324998627956}
+{'episode': 8, 'reward': 392.69422298669815, 'grasped': False, 'success': False, 'final_pos_err': 0.47315877271241036}
+{'episode': 9, 'reward': 321.93987572193146, 'grasped': False, 'success': False, 'final_pos_err': 0.3899760472832997}
+{'episode': 10, 'reward': 298.36382365226746, 'grasped': False, 'success': False, 'final_pos_err': 0.38475092781805753}
+Итого: захватов 0/10, success rate = 0/10, средняя награда 324.27

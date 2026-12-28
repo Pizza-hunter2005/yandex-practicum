@@ -1,0 +1,181 @@
+[
+  {
+    "name": "in-domain",
+    "params": {},
+    "grasps": 10,
+    "successes": 10
+  },
+  {
+    "name": "cube attempt 1",
+    "params": {
+      "cube_x": 0.15,
+      "cube_y": 0.1
+    },
+    "grasps": 0,
+    "successes": 0
+  },
+  {
+    "name": "cube attempt 2",
+    "params": {
+      "cube_x": 0.2,
+      "cube_y": 0.125
+    },
+    "grasps": 0,
+    "successes": 0
+  },
+  {
+    "name": "cube attempt 3",
+    "params": {
+      "cube_x": 0.25,
+      "cube_y": 0.15
+    },
+    "grasps": 0,
+    "successes": 0
+  },
+  {
+    "name": "cube attempt 4",
+    "params": {
+      "cube_x": 0.275,
+      "cube_y": 0.175
+    },
+    "grasps": 0,
+    "successes": 0
+  },
+  {
+    "name": "cube attempt 5",
+    "params": {
+      "cube_x": 0.3,
+      "cube_y": 0.2
+    },
+    "grasps": 0,
+    "successes": 0
+  },
+  {
+    "name": "cube attempt 6",
+    "params": {
+      "cube_x": 0.3,
+      "cube_y": 0.25
+    },
+    "grasps": 0,
+    "successes": 0
+  },
+  {
+    "name": "cube attempt 7",
+    "params": {
+      "cube_x": 0.3,
+      "cube_y": 0.3
+    },
+    "grasps": 0,
+    "successes": 0
+  },
+  {
+    "name": "cube attempt 8",
+    "params": {
+      "cube_x": -0.15,
+      "cube_y": 0.1
+    },
+    "grasps": 0,
+    "successes": 0
+  },
+  {
+    "name": "cube attempt 9",
+    "params": {
+      "cube_x": -0.25,
+      "cube_y": 0.15
+    },
+    "grasps": 0,
+    "successes": 0
+  },
+  {
+    "name": "cube attempt 10",
+    "params": {
+      "cube_x": -0.3,
+      "cube_y": 0.25
+    },
+    "grasps": 0,
+    "successes": 0
+  },
+  {
+    "name": "cube FINAL",
+    "params": {
+      "cube_x": 0.15,
+      "cube_y": 0.1
+    },
+    "grasps": 0,
+    "successes": 0,
+    "near_half": false
+  },
+  {
+    "name": "noise attempt 1",
+    "params": {
+      "obs_noise": 0.02
+    },
+    "grasps": 7,
+    "successes": 5
+  },
+  {
+    "name": "noise attempt 2",
+    "params": {
+      "obs_noise": 0.05
+    },
+    "grasps": 3,
+    "successes": 1
+  },
+  {
+    "name": "noise attempt 3",
+    "params": {
+      "obs_noise": 0.075
+    },
+    "grasps": 1,
+    "successes": 0
+  },
+  {
+    "name": "noise attempt 4",
+    "params": {
+      "obs_noise": 0.1
+    },
+    "grasps": 0,
+    "successes": 0
+  },
+  {
+    "name": "noise attempt 5",
+    "params": {
+      "obs_noise": 0.15
+    },
+    "grasps": 0,
+    "successes": 0
+  },
+  {
+    "name": "noise attempt 6",
+    "params": {
+      "obs_noise": 0.2
+    },
+    "grasps": 0,
+    "successes": 0
+  },
+  {
+    "name": "noise attempt 7",
+    "params": {
+      "obs_noise": 0.3
+    },
+    "grasps": 0,
+    "successes": 0
+  },
+  {
+    "name": "noise attempt 8",
+    "params": {
+      "obs_noise": 0.4
+    },
+    "grasps": 0,
+    "successes": 0
+  },
+  {
+    "name": "noise FINAL",
+    "params": {
+      "obs_noise": 0.02
+    },
+    "grasps": 7,
+    "successes": 5,
+    "near_half": false
+  }
+]

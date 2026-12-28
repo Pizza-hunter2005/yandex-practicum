@@ -1,0 +1,16 @@
+{
+  "name": "gripper_box_zero",
+  "change": "env_cfg.reward_config.scales.gripper_box = 0.0",
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "mean_reward": 82.2080307006836,
+  "final_step": 1000,
+  "SR": 0,
+  "grasps": 0,
+  "elapsed_seconds": 8624.37637925148,
+  "elapsed_is_full": true,
+  "checkpoint": "model_1000.pt",
+  "curve_start": 2,
+  "backend": "GTX 1650 / Docker",
+  "observation": "Подъём куба в 0/10, конечное расстояние < 0.05 м в 0/10; визуальную оценку см. видео."
+}

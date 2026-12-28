@@ -1,0 +1,17 @@
+{
+  "name": "max_iters_500",
+  "change": "MAX_ITERS = 500",
+  "num_envs": 4096,
+  "max_iters": 500,
+  "mean_reward": 1182.8187255859375,
+  "final_step": 499,
+  "SR": 8,
+  "grasps": 10,
+  "elapsed_seconds": 2121.908962249756,
+  "elapsed_is_full": false,
+  "checkpoint": "model_499.pt",
+  "curve_start": 304,
+  "backend": "GTX 1650 / Docker",
+  "observation": "Подъём куба в 10/10, конечное расстояние < 0.05 м в 8/10; визуальную оценку см. видео.",
+  "resumed_from": 300
+}

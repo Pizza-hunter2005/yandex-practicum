@@ -1,0 +1,16 @@
+{
+  "name": "box_target_strong",
+  "change": "env_cfg.reward_config.scales.box_target = 40.0",
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "mean_reward": 4751.60302734375,
+  "final_step": 1000,
+  "SR": 10,
+  "grasps": 10,
+  "elapsed_seconds": 10014.644625902176,
+  "elapsed_is_full": true,
+  "checkpoint": "model_1000.pt",
+  "curve_start": 1,
+  "backend": "GTX 1650 / Docker",
+  "observation": "Подъём куба в 10/10, конечное расстояние < 0.05 м в 10/10; визуальную оценку см. видео."
+}

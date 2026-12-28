@@ -1,0 +1,83 @@
+{
+  "episodes": [
+    {
+      "episode": 1,
+      "reward": 1483.6772410273552,
+      "grasped": true,
+      "success": true,
+      "final_pos_err": 0.010226740996308598
+    },
+    {
+      "episode": 2,
+      "reward": 1540.4160704016685,
+      "grasped": true,
+      "success": true,
+      "final_pos_err": 0.006596251826184941
+    },
+    {
+      "episode": 3,
+      "reward": 1525.9500006437302,
+      "grasped": true,
+      "success": true,
+      "final_pos_err": 0.005047444418180829
+    },
+    {
+      "episode": 4,
+      "reward": 1342.8015354275703,
+      "grasped": true,
+      "success": true,
+      "final_pos_err": 0.020764278499750245
+    },
+    {
+      "episode": 5,
+      "reward": 1506.4287602305412,
+      "grasped": true,
+      "success": true,
+      "final_pos_err": 0.013040581466953938
+    },
+    {
+      "episode": 6,
+      "reward": 1632.264303267002,
+      "grasped": true,
+      "success": true,
+      "final_pos_err": 0.006202003823136684
+    },
+    {
+      "episode": 7,
+      "reward": 1537.811170399189,
+      "grasped": true,
+      "success": true,
+      "final_pos_err": 0.005640281076706287
+    },
+    {
+      "episode": 8,
+      "reward": 1413.0100437402725,
+      "grasped": true,
+      "success": true,
+      "final_pos_err": 0.009094992404112724
+    },
+    {
+      "episode": 9,
+      "reward": 1552.6132903695107,
+      "grasped": true,
+      "success": true,
+      "final_pos_err": 0.006249975847292838
+    },
+    {
+      "episode": 10,
+      "reward": 1463.7684615850449,
+      "grasped": true,
+      "success": true,
+      "final_pos_err": 0.01810562424783726
+    }
+  ],
+  "n": 10,
+  "grasps": 10,
+  "successes": 10,
+  "mean_reward": 1499.8740877091884,
+  "seed": 42,
+  "cube_x": null,
+  "cube_y": null,
+  "obs_noise": 0.0,
+  "checkpoint": "/workspace/PhysicalAI_Practices/logs/box_target_strong/model_1000.pt"
+}

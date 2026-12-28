@@ -1,0 +1,13 @@
+{
+  "name": "baseline",
+  "change": "Дефолтные веса; NUM_ENVS и MAX_ITERS как в исходном ноутбуке",
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "mean_reward": 1386.071533203125,
+  "final_step": 1000,
+  "SR": 10,
+  "grasps": 10,
+  "elapsed_seconds": 3766.5840072631836,
+  "checkpoint": "model_1000.pt",
+  "observation": "Подъём куба в 10/10, конечное расстояние < 0.05 м в 10/10; визуальную оценку см. видео."
+}

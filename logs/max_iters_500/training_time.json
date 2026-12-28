@@ -1,0 +1,8 @@
+{
+  "elapsed_seconds": 2121.908962249756,
+  "elapsed_is_full": false,
+  "resumed_from": 300,
+  "completed_iterations": 500,
+  "local_remaining_iterations": 199,
+  "platform": "GTX 1650 / Docker (WSL2)"
+}
