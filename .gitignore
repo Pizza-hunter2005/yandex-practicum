@@ -3,7 +3,6 @@ __pycache__/
 .venv/
 .ipynb_checkpoints/
 *.pt
-*.mp4
 events.out.tfevents.*
 physical_ai_submission.zip
 PhysicalAI_Practices_backup.zip
